@@ -1,12 +1,12 @@
-"""One household, one steady job, and it belongs to the fridge."""
+"""One dog, full evidence, still loyal to the pack leader."""
 
 import os
 
 JOKE = (
-    "My fridge hums all night, so technically someone in this house "
-    "has a steady job and it's not me."
+    "My dog has seen me dance, cry, and eat cereal for dinner, "
+    "and still thinks I'm the pack leader."
 )
-assert len(JOKE) == 96 and len(JOKE) <= 200
+assert len(JOKE) == 95 and len(JOKE) <= 200
 
 
 def publish():
@@ -28,5 +28,5 @@ def publish():
 
 
 if __name__ == "__main__":
-    # Employee of the month, every month, by default.
-    print(publish(), len(JOKE), "chars, fridge still employed")
+    # Loyalty, despite the cereal.
+    print(publish(), len(JOKE), "chars, pack leader, somehow")
