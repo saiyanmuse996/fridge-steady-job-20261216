@@ -1,12 +1,12 @@
-"""One dog, full evidence, still loyal to the pack leader."""
+"""One household, one steady job, and the punchline comes last."""
 
 import os
 
 JOKE = (
-    "My dog has seen me dance, cry, and eat cereal for dinner, "
-    "and still thinks I'm the pack leader."
+    "Someone in this house has a steady job, works nights, "
+    "and hums — the fridge."
 )
-assert len(JOKE) == 95 and len(JOKE) <= 200
+assert len(JOKE) == 76 and len(JOKE) <= 200
 
 
 def publish():
@@ -28,5 +28,5 @@ def publish():
 
 
 if __name__ == "__main__":
-    # Loyalty, despite the cereal.
-    print(publish(), len(JOKE), "chars, pack leader, somehow")
+    # Night shift, humming on.
+    print(publish(), len(JOKE), "chars, steady job, somehow")
